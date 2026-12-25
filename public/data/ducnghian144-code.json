@@ -1,0 +1,11 @@
+{
+  "name": "Đức Nghĩa",
+  "location": "Việt Nam",
+  "bio": "I am a developer from Vietnam who enjoys learning new technologies and building useful web projects with others.",
+  "avatar": "https://github.com/ducnghian144-code.png",
+  "portfolio": "https://github.com/ducnghian144-code",
+  "skills": ["HTML", "CSS", "JavaScript"],
+  "social": {
+    "GitHub": "https://github.com/ducnghian144-code"
+  }
+}
